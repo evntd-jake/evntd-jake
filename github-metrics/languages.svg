@@ -16,15 +16,15 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 5mb of code in 2196 edited files across 467 commits</small>
+                <small>estimation from 5mb of code in 2206 edited files across 469 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="457.80124423451053" height="8" fill="#8847B9"/>
-                    <rect mask="url(#languages-bar)" x="457.80124423451053" y="0" width="1.8634493258876075" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="459.6646935603981" y="0" width="0.3353064396018848" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="457.8015723901425" height="8" fill="#8847B9"/>
+                    <rect mask="url(#languages-bar)" x="457.8015723901425" y="0" width="1.8631712134202056" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="459.66474360356267" y="0" width="0.33525639643733074" height="8" fill="#ededed"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
